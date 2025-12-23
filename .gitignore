@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.log
+
+# Python (optional)
+__pycache__/
+.ipynb_checkpoints/
